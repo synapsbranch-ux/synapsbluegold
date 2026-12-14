@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+upstream/
+models/
+work/
+runs/
+*.safetensors
+*.bin
+*.pt

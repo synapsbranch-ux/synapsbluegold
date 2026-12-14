@@ -1,0 +1,20 @@
+Loaded metadata with utf-8 encoding
+Loaded 4 samples from local files
+Data balancing: 4 -> 4
+Dataset initialized with 4 samples
+Loaded metadata with utf-8 encoding
+Loaded 2 samples from local files
+Data balancing: 2 -> 2
+Dataset initialized with 2 samples
+train notch image 327 39
+train notch text 74 39
+train bolt image 321 33
+train bolt text 67 33
+train hourglass image 319 31
+train hourglass text 65 31
+train plus image 331 43
+train plus text 77 43
+val gate image 323 35
+val gate text 72 35
+val stair image 323 35
+val stair text 70 35

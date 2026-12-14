@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Ralba Optical — round frame study</title>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0" stop-color="#92bedf" stop-opacity=".83"/>
+      <stop offset="1" stop-color="#d3ecff" stop-opacity=".38"/>
+    </linearGradient>
+  </defs>
+  <g id="eyewear">
+    <g id="hinges" fill="#131619">
+      <rect id="hinge-left" x="74" y="133" width="57" height="44" rx="12"/>
+      <rect id="hinge-right" x="893" y="133" width="57" height="44" rx="12"/>
+      <circle id="pin-left" cx="93" cy="155" r="5" fill="#d4dbe1"/>
+      <circle id="pin-right" cx="931" cy="155" r="5" fill="#d4dbe1"/>
+    </g>
+    <path id="bridge" d="M450 169 Q512 130 574 169" stroke="#131619" stroke-width="21" fill="none"/>
+    <g id="lenses">
+      <rect id="lens-left" x="119" y="77" width="336" height="263" rx="119" fill="url(#glass)"/>
+      <rect id="lens-right" x="569" y="77" width="336" height="263" rx="119" fill="url(#glass)"/>
+    </g>
+    <g id="rims" fill="none" stroke="#131619" stroke-width="24">
+      <rect id="rim-left" x="119" y="77" width="336" height="263" rx="119"/>
+      <rect id="rim-right" x="569" y="77" width="336" height="263" rx="119"/>
+    </g>
+    <g id="reflections" stroke="#ffffff" stroke-opacity=".92" stroke-width="13" fill="none" stroke-linecap="round">
+      <path id="shine-left" d="M168 183 Q177 133 225 122"/>
+      <path id="shine-right" d="M618 183 Q627 133 675 122"/>
+    </g>
+  </g>
+  </svg>

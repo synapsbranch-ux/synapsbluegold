@@ -1,0 +1,114 @@
+{
+  "git": {
+    "OmniSVG/OmniSVG": "308b49b3e3df29c8b5424bbaa7f1f7c6ff218e8d",
+    "OpenVGLab/OmniSVG-train": "812489fd9d191e39fe94bc0c4027e5d0121e0fc6",
+    "joanrod/star-vector": "0e083c1911760aa31bc576ca7f337a7f8ee605ec"
+  },
+  "hf": {
+    "4B": {
+      "repo": "OmniSVG/OmniSVG1.1_4B",
+      "revision": "117d4c4541839e02943554fe71c0a0d54fcef819",
+      "files": [
+        "README.md",
+        "config.json"
+      ],
+      "weights": {
+        "pytorch_model.bin": "39f36759fc677b329e01b5b34cf7c96a5b1922b659d65d80d565e3d782f5a6c4"
+      }
+    },
+    "8B": {
+      "repo": "OmniSVG/OmniSVG1.1_8B",
+      "revision": "f45d8cb9622e3c8cf94076e871cf2a03ef79349d",
+      "files": [
+        "README.md",
+        "config.json"
+      ],
+      "weights": {
+        "pytorch_model.bin": "08c9ef282c713d13e36527221f54031f344f9034349000a49d05e0f660a5b5a8"
+      }
+    },
+    "vl3": {
+      "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "chat_template.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "preprocessor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "weights": {}
+    },
+    "vl7": {
+      "repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "files": [
+        "README.md",
+        "chat_template.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "preprocessor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "weights": {}
+    },
+    "star": {
+      "repo": "starvector/starvector-1b-im2svg",
+      "revision": "380ab95d25a8e9ab1dc825debe238b4953ae13b9",
+      "files": [
+        "README.md",
+        "added_tokens.json",
+        "config.json",
+        "merges.txt",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json",
+        "model.safetensors.index.json"
+      ],
+      "weights": {
+        "model-00001-of-00002.safetensors": "bea3a2add4a0107ae405391eaaefd7b95339d33b1ad98ed87862716ebdc02c20",
+        "model-00002-of-00002.safetensors": "c71c1a94c42a1408f4a75e519814f10005061a0a81a3c87f0f136d475fa916b6"
+      }
+    },
+    "coder": {
+      "repo": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json",
+        "model.safetensors.index.json"
+      ],
+      "weights": {
+        "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+        "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+      }
+    },
+    "coder-q4": {
+      "repo": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "files": [
+        "README.md"
+      ],
+      "weights": {
+        "qwen2.5-coder-3b-instruct-q4_k_m.gguf": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7"
+      }
+    }
+  }
+}

@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "frames",
+    "source": "samples/frames.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 1024 512",
+      "ids": 18,
+      "text": [
+        "Ralba Optical"
+      ],
+      "groups": 5,
+      "paths": 3,
+      "gradients": 1
+    },
+    "source_hash": "cb729c03d2e8b8d08c0e54ca46c415f0591c8260a2d96a328eb2c2dfdb99cc28",
+    "error": "preprocess_failed"
+  },
+  {
+    "id": "badge",
+    "source": "samples/eval/badge.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 2,
+      "gradients": 0
+    },
+    "source_hash": "c8c6c899a99c9583ae3b912ccf29d31c4baf427350893690b935a7d499ceda36",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.001,
+    "omitted_groups": 0,
+    "len_pix": 62,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 1.898,
+      "normalized_mae": 1.899
+    }
+  },
+  {
+    "id": "bar",
+    "source": "samples/eval/bar.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "01e000bfb833e3c74525f171efd1b0669d6f11824ac7d2abdd012e6c831dc5fc",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 73,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.989,
+      "normalized_mae": 0.989
+    }
+  },
+  {
+    "id": "book",
+    "source": "samples/eval/book.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "5100be7bdb5c463513bef44425c7d38cfd50ee45440c4af0b0a29344604584b3",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 2.162,
+    "omitted_groups": 0,
+    "len_pix": 57,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: could not convert string to float: 'A'"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 3.65,
+      "normalized_mae": 1.495
+    }
+  },
+  {
+    "id": "bottle",
+    "source": "samples/eval/bottle.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "e6c67577fc2886330fcf7753ff86d5dacaa1ca9e58c5f6bb283fa9041ade4b5e",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0
+    },
+    "normalize_mae": 0.062,
+    "omitted_groups": 0,
+    "len_pix": 111,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0,
+      "original_mae": 1.062,
+      "normalized_mae": 1.0
+    }
+  },
+  {
+    "id": "bus",
+    "source": "samples/eval/bus.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "db7f98ad042540a20c2fe7c6c37a63104ed269c7802b91d64215d6d29769092a",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0
+    },
+    "normalize_mae": 0.064,
+    "omitted_groups": 0,
+    "len_pix": 162,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0,
+      "original_mae": 1.089,
+      "normalized_mae": 1.026
+    }
+  },
+  {
+    "id": "case",
+    "source": "samples/eval/case.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 0,
+      "gradients": 0
+    },
+    "source_hash": "9745fc94dbe1448c6731b9e2b3d31a50a52c552f0369be38e7b9a0586596f26e",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0
+    },
+    "normalize_mae": 0.147,
+    "omitted_groups": 0,
+    "len_pix": 129,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0,
+      "original_mae": 1.466,
+      "normalized_mae": 1.321
+    }
+  },
+  {
+    "id": "cloud",
+    "source": "samples/eval/cloud.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "2bdc771956cf67444603246e55c4a4d5c0f8ad070491bcfba7814923c7717244",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 31,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 1.384,
+      "normalized_mae": 1.384
+    }
+  },
+  {
+    "id": "cup",
+    "source": "samples/eval/cup.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "4c10daa66e99064ad5bdf5c7786f23d846f9f33a9d170e755fd06cebfb2e3549",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0
+    },
+    "normalize_mae": 0.956,
+    "omitted_groups": 0,
+    "len_pix": 161,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 3,
+      "gradients": 0,
+      "original_mae": 2.264,
+      "normalized_mae": 1.33
+    }
+  },
+  {
+    "id": "disc",
+    "source": "samples/eval/disc.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "ff950327235a84b2734df639cb14b88f36abee088ff2a85f275531ee81eadcf3",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.89,
+    "omitted_groups": 0,
+    "len_pix": 170,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 2.615,
+      "normalized_mae": 1.759
+    }
+  },
+  {
+    "id": "drop",
+    "source": "samples/eval/drop.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 2,
+      "gradients": 0
+    },
+    "source_hash": "1745ac02bb0bab03d6fee532b18e77647ca2504a0025995ea74459d5839538a5",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 2.256,
+    "omitted_groups": 0,
+    "len_pix": 60,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 4.14,
+      "normalized_mae": 1.938
+    }
+  },
+  {
+    "id": "envelope",
+    "source": "samples/eval/envelope.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "73fe8a9e9d3349489213329971971b164ff5ab0182f6fd815bf69932ef6415f9",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.026,
+    "omitted_groups": 0,
+    "len_pix": 80,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 1.669,
+      "normalized_mae": 1.644
+    }
+  },
+  {
+    "id": "eyewear",
+    "source": "samples/eval/eyewear.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 1024 512",
+      "ids": 17,
+      "text": [],
+      "groups": 5,
+      "paths": 3,
+      "gradients": 1
+    },
+    "source_hash": "365fcc3356990d4e827d9e5fc823fd66ea377d00bb18cb7b0565cbf53ba911b4",
+    "error": "ValueError: Unresolved gradient"
+  },
+  {
+    "id": "flag",
+    "source": "samples/eval/flag.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "17ad1c3b7f15c77c1c3db7d89deaa15c9106d36d6c6bc1b23e0eb013b37ec2ea",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 56,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 0.741,
+      "normalized_mae": 0.741
+    }
+  },
+  {
+    "id": "fold",
+    "source": "samples/eval/fold.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 0,
+      "gradients": 0
+    },
+    "source_hash": "ae9d7a20f2fc977b8be8749d64bbe785ee7db29e382737af7c4c566a143a4952",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 15.089,
+    "omitted_groups": 0,
+    "len_pix": 58,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 15.46,
+      "normalized_mae": 1.143
+    }
+  },
+  {
+    "id": "key",
+    "source": "samples/eval/key.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "b3507256a8d3da1fabc201477001b1af0080aa5af21f0af9a17d0dac8cc0c689",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.007,
+    "omitted_groups": 0,
+    "len_pix": 79,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: could not convert string to float: 'L'"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.845,
+      "normalized_mae": 0.843
+    }
+  },
+  {
+    "id": "kite",
+    "source": "samples/eval/kite.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 2,
+      "gradients": 0
+    },
+    "source_hash": "b0a3db294f6f7ce3dd5e61485adb04add0001d6b2487c80a2db1f8a86c36ddee",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.213,
+    "omitted_groups": 0,
+    "len_pix": 70,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: not enough values to unpack (expected 2, got 1)"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 0.964,
+      "normalized_mae": 0.785
+    }
+  },
+  {
+    "id": "leaf",
+    "source": "samples/eval/leaf.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 2,
+      "gradients": 0
+    },
+    "source_hash": "cf3138b929fb66bd1f6ea89c91177daa8d36258a8285221d0798af0cae3a4922",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 17.723,
+    "omitted_groups": 0,
+    "len_pix": 54,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 19.257,
+      "normalized_mae": 1.951
+    }
+  },
+  {
+    "id": "moon",
+    "source": "samples/eval/moon.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "c93781b65d512aecb2603ca6814a45416161ed70293ad35a0532843c891edad1",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 7.447,
+    "omitted_groups": 0,
+    "len_pix": 27,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 9.637,
+      "normalized_mae": 2.201
+    }
+  },
+  {
+    "id": "pin",
+    "source": "samples/eval/pin.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "5c832e995aa5dad8a5039a2629ba09715e46f56c3fec357db99194e10b03af4e",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 1.83,
+    "omitted_groups": 0,
+    "len_pix": 64,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 2.898,
+      "normalized_mae": 1.072
+    }
+  },
+  {
+    "id": "pyramid",
+    "source": "samples/eval/pyramid.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "18b3bf7847e09600fde3c048c6b5716940cfb1ebb25efffc348ba021eb28d52f",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 0.005,
+    "omitted_groups": 0,
+    "len_pix": 62,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 0.905,
+      "normalized_mae": 0.902
+    }
+  },
+  {
+    "id": "ribbon",
+    "source": "samples/eval/ribbon.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 2,
+      "gradients": 0
+    },
+    "source_hash": "92ee7f0e5a048e1215eca8ab36993ea1a6282be29fc54195883d9bb97324fa23",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0
+    },
+    "normalize_mae": 2.57,
+    "omitted_groups": 0,
+    "len_pix": 50,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 2,
+      "gradients": 0,
+      "original_mae": 3.288,
+      "normalized_mae": 1.399
+    }
+  },
+  {
+    "id": "star",
+    "source": "samples/eval/star.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 0,
+      "gradients": 0
+    },
+    "source_hash": "6a1b3d0d3a7619d435c7738c1f443891f08db63089667a8c94217dc69fef1df3",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 37,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.924,
+      "normalized_mae": 0.924
+    }
+  },
+  {
+    "id": "sunrise",
+    "source": "samples/eval/sunrise.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "2831d5bb8b7b584387b39a8b5dc5603f569cbaa232e899538e4fc27d873aad25",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 97,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.824,
+      "normalized_mae": 0.824
+    }
+  },
+  {
+    "id": "switch",
+    "source": "samples/eval/switch.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [
+        "A",
+        "B",
+        "C"
+      ],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "726d7ad60af7e2436b4b98655eeab226fe72038620269d5e5d891696cf16bb0a",
+    "error": "preprocess_failed"
+  },
+  {
+    "id": "watch",
+    "source": "samples/eval/watch.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "c6e848dbe4d36d7019f569319f8decd8529567aed73fd8f1c0ec38af27732d53",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0
+    },
+    "normalize_mae": 2.934,
+    "omitted_groups": 0,
+    "len_pix": 212,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 4,
+      "gradients": 0,
+      "original_mae": 4.214,
+      "normalized_mae": 2.432
+    }
+  },
+  {
+    "id": "label-01",
+    "source": "samples/layout/label-01.svg",
+    "split": "held-out",
+    "original": {
+      "viewBox": "0 0 600 200",
+      "ids": 2,
+      "text": [
+        "\u00c9t\u00e9 \u00e0 Port-au-Prince",
+        "Krey\u00f2l"
+      ],
+      "groups": 1,
+      "paths": 0,
+      "gradients": 0
+    },
+    "source_hash": "588d8c1182616e1a31fe06f0080e87d24b05c7a1bb2f5747cdf6c2b2d8f57546",
+    "error": "preprocess_failed"
+  },
+  {
+    "id": "notch",
+    "family": "notch",
+    "prompt": "A blue notched ticket.",
+    "source": "samples/smoke/notch.svg",
+    "split": "train",
+    "sha256": "a375b46ff1d9dbbff61df7750038e0cef5557bf04f5432003ae335c86cc87aa6",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "a375b46ff1d9dbbff61df7750038e0cef5557bf04f5432003ae335c86cc87aa6",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 37,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 1.337,
+      "normalized_mae": 1.337
+    }
+  },
+  {
+    "id": "bolt",
+    "family": "bolt",
+    "prompt": "A blue lightning bolt.",
+    "source": "samples/smoke/bolt.svg",
+    "split": "train",
+    "sha256": "0910ce614df4640af4eb8bd2551948822ed0b6434dc535fc6b5e77b2824f66d9",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "0910ce614df4640af4eb8bd2551948822ed0b6434dc535fc6b5e77b2824f66d9",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 31,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: not enough values to unpack (expected 2, got 1)"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.695,
+      "normalized_mae": 0.695
+    }
+  },
+  {
+    "id": "hourglass",
+    "family": "hourglass",
+    "prompt": "A blue hourglass.",
+    "source": "samples/smoke/hourglass.svg",
+    "split": "train",
+    "sha256": "848cfe1dde6c98bb786543f0f9d6d5754d1add9f95dbfe1a7ae73cc40d4b5a46",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "848cfe1dde6c98bb786543f0f9d6d5754d1add9f95dbfe1a7ae73cc40d4b5a46",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 29,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 0.772,
+      "normalized_mae": 0.772
+    }
+  },
+  {
+    "id": "plus",
+    "family": "plus",
+    "prompt": "A blue plus sign.",
+    "source": "samples/smoke/plus.svg",
+    "split": "train",
+    "sha256": "09cadff6038b0daf4f3a81dfd74be706cb36261e138bf5afc1ec9f85b93d2346",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "09cadff6038b0daf4f3a81dfd74be706cb36261e138bf5afc1ec9f85b93d2346",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 41,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 1.042,
+      "normalized_mae": 1.042
+    }
+  },
+  {
+    "id": "gate",
+    "family": "gate",
+    "prompt": "A blue doorway with an open bottom.",
+    "source": "samples/smoke/gate.svg",
+    "split": "val",
+    "sha256": "c3c33dec55c7cd6da4e6de053b0c81792e48f2cf314c54bfb74933360aaee359",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "c3c33dec55c7cd6da4e6de053b0c81792e48f2cf314c54bfb74933360aaee359",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 33,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 1.043,
+      "normalized_mae": 1.043
+    }
+  },
+  {
+    "id": "stair",
+    "family": "stair",
+    "prompt": "A blue three-step staircase.",
+    "source": "samples/smoke/stair.svg",
+    "split": "val",
+    "sha256": "9a5f4cace460447058388e28af2694ea3a330c311586e4897cd738bba7076e3e",
+    "original": {
+      "viewBox": "0 0 200 200",
+      "ids": 1,
+      "text": [],
+      "groups": 1,
+      "paths": 1,
+      "gradients": 0
+    },
+    "source_hash": "9a5f4cace460447058388e28af2694ea3a330c311586e4897cd738bba7076e3e",
+    "normalized": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0
+    },
+    "normalize_mae": 0.0,
+    "omitted_groups": 0,
+    "len_pix": 33,
+    "stock": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "error": "ValueError: Blank output"
+    },
+    "aligned": {
+      "viewBox": "0.0 0.0 200.0 200.0",
+      "ids": 0,
+      "text": [],
+      "groups": 0,
+      "paths": 1,
+      "gradients": 0,
+      "original_mae": 1.351,
+      "normalized_mae": 1.351
+    }
+  }
+]

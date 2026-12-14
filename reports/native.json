@@ -1,0 +1,897 @@
+{
+  "edit-left": {
+    "transparent": {
+      "changed": 64530,
+      "outside": 0
+    },
+    "#ffffff": {
+      "changed": 64530,
+      "outside": 0
+    },
+    "#151c25": {
+      "changed": 64530,
+      "outside": 0
+    }
+  },
+  "edit-right": {
+    "transparent": {
+      "changed": 64525,
+      "outside": 0
+    },
+    "#ffffff": {
+      "changed": 64525,
+      "outside": 0
+    },
+    "#151c25": {
+      "changed": 64525,
+      "outside": 0
+    }
+  },
+  "motion-eyewear": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        37.5,
+        0
+      ],
+      "changed": 5641,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        75,
+        0
+      ],
+      "changed": 5632,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        112.5,
+        0
+      ],
+      "changed": 5643,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        150,
+        0
+      ],
+      "changed": 5629,
+      "outside": 0
+    }
+  ],
+  "edit-case": {
+    "changed": 13316,
+    "outside": 0
+  },
+  "motion-case": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 736,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 1208,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 1680,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 2152,
+      "outside": 0
+    }
+  ],
+  "edit-drop": {
+    "changed": 13530,
+    "outside": 0
+  },
+  "motion-drop": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 1152,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 1670,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 2193,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 2717,
+      "outside": 0
+    }
+  ],
+  "edit-disc": {
+    "changed": 17247,
+    "outside": 0
+  },
+  "motion-disc": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 2347,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 3595,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 4843,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 6091,
+      "outside": 0
+    }
+  ],
+  "edit-switch": {
+    "changed": 10707,
+    "outside": 0
+  },
+  "motion-switch": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 2245,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 3519,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 4857,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 5577,
+      "outside": 0
+    }
+  ],
+  "edit-bottle": {
+    "changed": 7536,
+    "outside": 0
+  },
+  "motion-bottle": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 988,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 1840,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 2692,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 3544,
+      "outside": 0
+    }
+  ],
+  "edit-envelope": {
+    "changed": 17577,
+    "outside": 0
+  },
+  "motion-envelope": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 1832,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 3045,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 4242,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 5134,
+      "outside": 0
+    }
+  ],
+  "edit-bus": {
+    "changed": 11143,
+    "outside": 0
+  },
+  "motion-bus": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 1322,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 2286,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 3250,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 4212,
+      "outside": 0
+    }
+  ],
+  "edit-star": {
+    "changed": 11449,
+    "outside": 0
+  },
+  "motion-star": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 1412,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 2084,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 2752,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 3406,
+      "outside": 0
+    }
+  ],
+  "edit-moon": {
+    "changed": 8337,
+    "outside": 0
+  },
+  "motion-moon": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 1221,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 1875,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 2559,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 3211,
+      "outside": 0
+    }
+  ],
+  "edit-watch": {
+    "changed": 4430,
+    "outside": 0
+  },
+  "motion-watch": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 2030,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 3081,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 4178,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 5188,
+      "outside": 0
+    }
+  ],
+  "edit-book": {
+    "changed": 18114,
+    "outside": 0
+  },
+  "motion-book": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 1402,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 2457,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 3495,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 4521,
+      "outside": 0
+    }
+  ],
+  "edit-kite": {
+    "changed": 8486,
+    "outside": 0
+  },
+  "motion-kite": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 1218,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 1806,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 2385,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 2891,
+      "outside": 0
+    }
+  ],
+  "edit-cloud": {
+    "changed": 13708,
+    "outside": 0
+  },
+  "motion-cloud": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        2,
+        0
+      ],
+      "changed": 811,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        4,
+        0
+      ],
+      "changed": 1249,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        6,
+        0
+      ],
+      "changed": 1687,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        8,
+        0
+      ],
+      "changed": 2125,
+      "outside": 0
+    }
+  ],
+  "edit-key": {
+    "changed": 8251,
+    "outside": 0
+  },
+  "motion-key": [
+    {
+      "t": 0,
+      "translation": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "outside": 0
+    },
+    {
+      "t": 0.5,
+      "translation": [
+        0,
+        1.75
+      ],
+      "changed": 1120,
+      "outside": 0
+    },
+    {
+      "t": 1,
+      "translation": [
+        0,
+        3.5
+      ],
+      "changed": 1881,
+      "outside": 0
+    },
+    {
+      "t": 1.5,
+      "translation": [
+        0,
+        5.25
+      ],
+      "changed": 2644,
+      "outside": 0
+    },
+    {
+      "t": 2,
+      "translation": [
+        0,
+        7
+      ],
+      "changed": 3220,
+      "outside": 0
+    }
+  ],
+  "edit-cup": {
+    "changed": 11296,
+    "outside": 0
+  },
+  "edit-pin": {
+    "changed": 12700,
+    "outside": 0
+  },
+  "edit-flag": {
+    "changed": 9035,
+    "outside": 0
+  },
+  "edit-pyramid": {
+    "changed": 10007,
+    "outside": 0
+  },
+  "label-01": [
+    94,
+    39,
+    506,
+    152
+  ],
+  "label-02": [
+    211,
+    46,
+    389,
+    144
+  ],
+  "label-03": [
+    207,
+    44,
+    393,
+    144
+  ],
+  "label-04": [
+    239,
+    47,
+    361,
+    144
+  ],
+  "label-05": [
+    199,
+    48,
+    401,
+    144
+  ],
+  "label-06": [
+    232,
+    44,
+    368,
+    144
+  ],
+  "label-07": [
+    180,
+    46,
+    420,
+    151
+  ],
+  "label-08": [
+    213,
+    44,
+    387,
+    144
+  ],
+  "label-09": [
+    243,
+    44,
+    358,
+    152
+  ],
+  "label-10": [
+    231,
+    39,
+    369,
+    144
+  ],
+  "label-11": [
+    237,
+    46,
+    362,
+    144
+  ],
+  "label-12": [
+    211,
+    44,
+    389,
+    144
+  ],
+  "label-13": [
+    198,
+    45,
+    402,
+    151
+  ],
+  "sign-1820": [
+    102,
+    719,
+    978,
+    1122
+  ],
+  "sign-1920": [
+    102,
+    769,
+    978,
+    1172
+  ]
+}

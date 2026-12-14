@@ -1,0 +1,80 @@
+[
+  {
+    "id": "notch",
+    "split": "train",
+    "family": "notch",
+    "source": "samples/smoke/notch.svg",
+    "sha256": "a375b46ff1d9dbbff61df7750038e0cef5557bf04f5432003ae335c86cc87aa6",
+    "normalized": "ee487db8aa1420b5d84729e4d4e4e813f719996237beab842c262e5a02bc3ecf",
+    "png": "edabebab87216dc614faa7de8c75ec7147f5d345add73e1420f9ac6066f3c407",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 37
+  },
+  {
+    "id": "bolt",
+    "split": "train",
+    "family": "bolt",
+    "source": "samples/smoke/bolt.svg",
+    "sha256": "0910ce614df4640af4eb8bd2551948822ed0b6434dc535fc6b5e77b2824f66d9",
+    "normalized": "cc233decaf7633d45b2daba1509ab0f679dc32e8d27e4546be202a73201dd76e",
+    "png": "f5750e9e05c08df5d928b90fa9827af4c083773963b7cc5e74c4377de092237d",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 31
+  },
+  {
+    "id": "hourglass",
+    "split": "train",
+    "family": "hourglass",
+    "source": "samples/smoke/hourglass.svg",
+    "sha256": "848cfe1dde6c98bb786543f0f9d6d5754d1add9f95dbfe1a7ae73cc40d4b5a46",
+    "normalized": "0393e1172900455706be557b481c464328ce0a65392367a6bfb89849dd4cd400",
+    "png": "f85c6433d34c811ac68bb558352ca563a5fc08646a74ad8514883659d2082764",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 29
+  },
+  {
+    "id": "plus",
+    "split": "train",
+    "family": "plus",
+    "source": "samples/smoke/plus.svg",
+    "sha256": "09cadff6038b0daf4f3a81dfd74be706cb36261e138bf5afc1ec9f85b93d2346",
+    "normalized": "16cc739af864868ee831dce26b6122740f7a291b2ea7fc22fe7497501eaee28a",
+    "png": "c727af487ac7ca4dfe4b6ca5edcaba026b88815fe340ddf06171f71c485ffbe9",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 41
+  },
+  {
+    "id": "gate",
+    "split": "val",
+    "family": "gate",
+    "source": "samples/smoke/gate.svg",
+    "sha256": "c3c33dec55c7cd6da4e6de053b0c81792e48f2cf314c54bfb74933360aaee359",
+    "normalized": "0a961fafc3dd529386ca54388a3f93436730f1a91c400d94048dce77d5a20983",
+    "png": "ec9fdedf3610b11ea8eff05611c798a732837b94923b24504610bd02e3abd684",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 33
+  },
+  {
+    "id": "stair",
+    "split": "val",
+    "family": "stair",
+    "source": "samples/smoke/stair.svg",
+    "sha256": "9a5f4cace460447058388e28af2694ea3a330c311586e4897cd738bba7076e3e",
+    "normalized": "af58b4d9ca4963423ba6d183bf13acb636dcfbd04c9895a94315afcb0f536558",
+    "png": "45a05c56f67304bb110cc1627a185a9d077ebb2f7c53ecf9f962685b60076216",
+    "origin": "BlueGold original geometric fixture, v1",
+    "permission": "MIT fixture",
+    "render": "CairoSVG 448x448 white",
+    "len_pix": 33
+  }
+]

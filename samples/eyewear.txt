@@ -1,0 +1,1 @@
+Draw front-facing rounded black eyeglasses on a transparent 1024 × 512 canvas. Two identical lenses with a subtle blue tint, a curved bridge, symmetric hinges and a small highlight on each lens. Keep the lenses, rims, bridge, highlights and hinges independently editable. Below the glasses put the editable words “Ralba Optical”.

@@ -1,0 +1,6 @@
+{"id": "notch", "family": "notch", "prompt": "A blue notched ticket.", "source": "samples/smoke/notch.svg", "split": "train", "sha256": "a375b46ff1d9dbbff61df7750038e0cef5557bf04f5432003ae335c86cc87aa6"}
+{"id": "bolt", "family": "bolt", "prompt": "A blue lightning bolt.", "source": "samples/smoke/bolt.svg", "split": "train", "sha256": "0910ce614df4640af4eb8bd2551948822ed0b6434dc535fc6b5e77b2824f66d9"}
+{"id": "hourglass", "family": "hourglass", "prompt": "A blue hourglass.", "source": "samples/smoke/hourglass.svg", "split": "train", "sha256": "848cfe1dde6c98bb786543f0f9d6d5754d1add9f95dbfe1a7ae73cc40d4b5a46"}
+{"id": "plus", "family": "plus", "prompt": "A blue plus sign.", "source": "samples/smoke/plus.svg", "split": "train", "sha256": "09cadff6038b0daf4f3a81dfd74be706cb36261e138bf5afc1ec9f85b93d2346"}
+{"id": "gate", "family": "gate", "prompt": "A blue doorway with an open bottom.", "source": "samples/smoke/gate.svg", "split": "val", "sha256": "c3c33dec55c7cd6da4e6de053b0c81792e48f2cf314c54bfb74933360aaee359"}
+{"id": "stair", "family": "stair", "prompt": "A blue three-step staircase.", "source": "samples/smoke/stair.svg", "split": "val", "sha256": "9a5f4cace460447058388e28af2694ea3a330c311586e4897cd738bba7076e3e"}

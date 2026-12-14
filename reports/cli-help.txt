@@ -1,0 +1,43 @@
+usage: inference.py [-h] --task {text-to-svg,image-to-svg} --input INPUT
+                    [--output OUTPUT] [--model-size {8B,4B}]
+                    [--model-path MODEL_PATH] [--weight-path WEIGHT_PATH]
+                    [--num-candidates NUM_CANDIDATES]
+                    [--temperature TEMPERATURE] [--top-p TOP_P]
+                    [--top-k TOP_K] [--repetition-penalty REPETITION_PENALTY]
+                    [--max-length MAX_LENGTH] [--replace-background]
+                    [--no-replace-background] [--save-png]
+                    [--save-all-candidates] [--verbose]
+
+OmniSVG Inference Script
+
+options:
+  -h, --help            show this help message and exit
+  --task {text-to-svg,image-to-svg}
+                        Task type: text-to-svg or image-to-svg
+  --input INPUT         Input file (.txt for text-to-svg) or directory (for
+                        image-to-svg)
+  --output OUTPUT       Output directory for generated SVGs
+  --model-size {8B,4B}  Model size to use (default: 8B)
+  --model-path MODEL_PATH
+                        Local path or HuggingFace repo ID for Qwen model
+                        (overrides config)
+  --weight-path WEIGHT_PATH
+                        Local path or HuggingFace repo ID for OmniSVG weights
+                        (overrides config)
+  --num-candidates NUM_CANDIDATES
+                        Number of candidates to generate (default: 4)
+  --temperature TEMPERATURE
+                        Sampling temperature (default: task-specific)
+  --top-p TOP_P         Top-p sampling (default: task-specific)
+  --top-k TOP_K         Top-k sampling (default: task-specific)
+  --repetition-penalty REPETITION_PENALTY
+                        Repetition penalty (default: task-specific)
+  --max-length MAX_LENGTH
+                        Max token length (default: 1536)
+  --replace-background  Replace non-white background in images (default: True)
+  --no-replace-background
+                        Do not replace background
+  --save-png            Also save rendered PNG images
+  --save-all-candidates
+                        Save all candidates (default: save only the best one)
+  --verbose             Enable verbose output
