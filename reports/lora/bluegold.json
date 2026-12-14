@@ -1,0 +1,73 @@
+{
+  "base": {
+    "repo": "OmniSVG/OmniSVG1.1_4B",
+    "revision": "117d4c4541839e02943554fe71c0a0d54fcef819",
+    "files": [
+      "README.md",
+      "config.json"
+    ],
+    "weights": {
+      "pytorch_model.bin": "39f36759fc677b329e01b5b34cf7c96a5b1922b659d65d80d565e3d782f5a6c4"
+    }
+  },
+  "processor": {
+    "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "files": [
+      "LICENSE",
+      "README.md",
+      "chat_template.json",
+      "config.json",
+      "generation_config.json",
+      "merges.txt",
+      "preprocessor_config.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "weights": {}
+  },
+  "git": {
+    "OmniSVG/OmniSVG": "308b49b3e3df29c8b5424bbaa7f1f7c6ff218e8d",
+    "OpenVGLab/OmniSVG-train": "812489fd9d191e39fe94bc0c4027e5d0121e0fc6",
+    "joanrod/star-vector": "0e083c1911760aa31bc576ca7f337a7f8ee605ec"
+  },
+  "fixture": "notch",
+  "validation": "gate",
+  "seed": 42,
+  "device": "cpu",
+  "steps": 4,
+  "trainable": 7372800,
+  "elapsed_s": 67.16943814900014,
+  "gradient_checks": [
+    {
+      "tensors": 288,
+      "norm": 0.9999995231628418
+    },
+    {
+      "tensors": 288,
+      "norm": 0.9999993443489075
+    },
+    {
+      "tensors": 288,
+      "norm": 0.999999463558197
+    },
+    {
+      "tensors": 288,
+      "norm": 0.9999992251396179
+    }
+  ],
+  "train_loss": [
+    3.2186548709869385,
+    2.960768461227417
+  ],
+  "val_loss": [
+    3.8068454265594482,
+    3.809183120727539
+  ],
+  "generation": "OmniSVG config.yaml, 4B, unmodified generation IDs",
+  "sha256": {
+    "adapter_model.safetensors": "02c5676ab75185b7d72e302ccb53e33a1ae5f21396921237c190e4e5c480cd06",
+    "adapter_config.json": "5ea04a9996f63e1f460ec61eaf13d6926c186a1aeef4cce332032d2bec191b44"
+  }
+}

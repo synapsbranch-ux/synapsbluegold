@@ -154,7 +154,7 @@ def main():
     model, _ = load(train.SketchDecoder, "4B", device)
     base = model.transformer
     base.config.use_cache = False
-    base.config._name_or_path = LOCK["hf"]["4B"]["repo"]
+    base.config._name_or_path = base.name_or_path = LOCK["hf"]["4B"]["repo"]
     folder = args.output / "adapter"
     fixed = batches["train"][0]
     validation = batches["val"][0]
@@ -180,6 +180,7 @@ def main():
     net = get_peft_model(
         base,
         LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, target_modules=PROJECTIONS, bias="none"),
+        revision=LOCK["hf"]["4B"]["revision"],
     )
     trainable = [(n, p) for n, p in net.named_parameters() if p.requires_grad]
     if not trainable or any(".lora_" not in n or ".self_attn." not in n for n, p in trainable):

@@ -1,0 +1,39 @@
+{
+  "device": "cpu",
+  "seed": 42,
+  "size": "4B",
+  "task": "text-to-svg",
+  "checkpoint": "117d4c4541839e02943554fe71c0a0d54fcef819",
+  "input": "A blue notched ticket.",
+  "requested": 1,
+  "buffer": 0,
+  "returned": 1,
+  "adapter": "adapter",
+  "load_s": 14.7127508210001,
+  "sampler": {
+    "max_new_tokens": 96,
+    "num_return_sequences": 1,
+    "use_cache": true,
+    "do_sample": true,
+    "temperature": 0.5,
+    "top_p": 0.88,
+    "top_k": 50,
+    "repetition_penalty": 1.05,
+    "early_stopping": true,
+    "no_repeat_ngram_size": 0,
+    "eos_token_id": 196999,
+    "pad_token_id": 151643,
+    "bos_token_id": 196998
+  },
+  "input_length": 86,
+  "sampled": 1,
+  "generate_s": 74.89642533999995,
+  "peak_vram_bytes": null,
+  "eos": [
+    false
+  ],
+  "lengths": [
+    96
+  ],
+  "wall_s": 90.1943414970001
+}

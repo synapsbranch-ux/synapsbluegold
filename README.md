@@ -21,6 +21,8 @@ python -m playwright install chromium --only-shell
 export OMP_NUM_THREADS=7 MKL_NUM_THREADS=7
 python -m unittest -v
 python -m bg.native
+python -m bg.edit samples/frames.svg work/amber.svg --target lens-left --colors '#dc8c20' '#ffe2a6' --box 119 77 455 340
+cmp samples/amber.svg work/amber.svg
 ```
 
 For an existing Chromium build, set `CHROMIUM` to its executable path. The native check uses an offline browser context and a restricted SVG profile. To regenerate the bundled synthetic data from the fixture definitions, run `python -m bg.fixtures` before testing. Only do this when intentionally rebuilding the fixed test set.

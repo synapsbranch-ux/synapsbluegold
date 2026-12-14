@@ -130,7 +130,7 @@ def check_tint(before, after, target, region, colors):
     expected = parse(tint(before, target, colors))
     if ET.tostring(parse(after), method="c14n") != ET.tostring(expected, method="c14n"):
         raise ValueError("Unexpected structure, text, paint or protected change")
-    a, b = (render(raw, (1024, 512), trusted=True) for raw in (before, after))
+    a, b = (render(raw, (1024, 512)) for raw in (before, after))
     result = {}
     for color in ("transparent", "#ffffff", "#151c25"):
         x, y = (a, b) if color == "transparent" else (background(a, color), background(b, color))
